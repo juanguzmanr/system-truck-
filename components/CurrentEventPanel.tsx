@@ -110,7 +110,7 @@ const CurrentEventPanel: React.FC<CurrentEventPanelProps> = ({ operator, onAssig
             )}
             <form onSubmit={(e) => { e.preventDefault(); onSendMessage(chatText); setChatText(''); }} className="flex gap-2">
               <input type="text" value={chatText} onChange={(e) => setChatText(e.target.value)} placeholder="Instrucción directa..." className="flex-1 bg-slate-950 border border-slate-700 rounded px-4 py-2 text-sm text-slate-100 font-mono" />
-              <button type="submit" className="bg-blue-600 px-4 rounded font-bold">></button>
+              <button type="submit" className="bg-blue-600 px-4 rounded font-bold"></button>
             </form>
           </div>
         </div>
